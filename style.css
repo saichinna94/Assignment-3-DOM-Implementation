@@ -1,0 +1,77 @@
+/* Reset and base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+  background-color: #fff;
+}
+
+header {
+  background-color: #eee;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px 0;
+  font-size: 2rem;
+}
+
+/* Box container */
+.container {
+  display: flex;
+  margin: 60px auto 40px;
+  width: max-content;
+  gap: 30px;
+}
+
+.container .box {
+  width: 100px;
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 12px;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* Wrapper for input and button */
+.input-group {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+/* Right-aligned input */
+input[type="text"] {
+  width: 150px;
+  height: 28px;
+  font-size: 13px;
+  padding-left: 8px;
+  padding-right: 8px;
+  border: 1px solid #ccc;
+  vertical-align: middle;
+  border-radius: 4px;
+  outline: none;
+  text-align: left;
+  margin-right: 3px; /* <<< adds small space between input and button */
+}
+
+/* Greet button styling */
+button {
+  width: 60px;
+  height: 28px;
+  font-size: 13px;
+  border: 1px solid #999;
+  background-color: #ccc;
+  cursor: pointer;
+  vertical-align: middle;
+  border-radius: 4px;
+}
+
+button:hover {
+  background-color: #bbb;
+}
